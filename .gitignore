@@ -1,0 +1,6 @@
+*.zip
+*.pdf
+*.db
+*.sqlite3
+*.csv
+notes/

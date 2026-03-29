@@ -1,0 +1,1 @@
+SELECT "first_name" || ' ' || "last_name" AS "Full Name", "birth_country", "birth_city", "debut" AS "first_played" FROM "players" WHERE "birth_country" != 'USA' AND "debut" IS NOT NULL ORDER BY "debut" ASC LIMIT 30;

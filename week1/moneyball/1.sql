@@ -1,0 +1,1 @@
+SELECT s.year, ROUND(AVG(s.salary),2) FROM salaries s GROUP BY s.year ORDER BY s.year DESC;
